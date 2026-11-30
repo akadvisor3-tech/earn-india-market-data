@@ -591,10 +591,6 @@
     "yahoo": "DRREDDY.NS",
     "sector": "Healthcare"
   },
-  "DUMMYHEG": {
-    "yahoo": "DUMMYHEG.NS",
-    "sector": "Capital Goods"
-  },
   "EIDPARRY": {
     "yahoo": "EIDPARRY.NS",
     "sector": "Fast Moving Consumer Goods"
@@ -809,6 +805,10 @@
   },
   "HEGAM": {
     "yahoo": "HEGAM.NS",
+    "sector": "Capital Goods"
+  },
+  "HEGRAPHITE": {
+    "yahoo": "HEGRAPHITE.NS",
     "sector": "Capital Goods"
   },
   "HFCL": {
